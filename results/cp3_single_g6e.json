@@ -1,0 +1,84 @@
+{
+  "summary": {
+    "instance": "g6e.xlarge",
+    "gpu": "L40S",
+    "workers": 4,
+    "total_audios": 10,
+    "successful": 10,
+    "total_audio_duration": 1995,
+    "total_processing_time": 148.98476431162314,
+    "avg_rtf": 0.07467907985545019
+  },
+  "details": [
+    {
+      "audio_file": "test_10s.wav",
+      "duration": 10,
+      "processing_time": 0.852932370657242,
+      "rtf": 0.0852932370657242,
+      "success": true
+    },
+    {
+      "audio_file": "test_15s.wav",
+      "duration": 15,
+      "processing_time": 1.169421234860212,
+      "rtf": 0.07796141565734746,
+      "success": true
+    },
+    {
+      "audio_file": "test_20s.wav",
+      "duration": 20,
+      "processing_time": 1.657258054363032,
+      "rtf": 0.0828629027181516,
+      "success": true
+    },
+    {
+      "audio_file": "test_60s.wav",
+      "duration": 60,
+      "processing_time": 4.465437163210068,
+      "rtf": 0.0744239527201678,
+      "success": true
+    },
+    {
+      "audio_file": "test_90s.wav",
+      "duration": 90,
+      "processing_time": 7.274948531747598,
+      "rtf": 0.0808327614638622,
+      "success": true
+    },
+    {
+      "audio_file": "test_120s.wav",
+      "duration": 120,
+      "processing_time": 9.369423826192149,
+      "rtf": 0.07807853188493458,
+      "success": true
+    },
+    {
+      "audio_file": "test_300s.wav",
+      "duration": 300,
+      "processing_time": 22.7793754033238,
+      "rtf": 0.07593125134441267,
+      "success": true
+    },
+    {
+      "audio_file": "test_360s.wav",
+      "duration": 360,
+      "processing_time": 27.27037385739571,
+      "rtf": 0.07575103849276586,
+      "success": true
+    },
+    {
+      "audio_file": "test_420s.wav",
+      "duration": 420,
+      "processing_time": 30.25269872842943,
+      "rtf": 0.07203023506768912,
+      "success": true
+    },
+    {
+      "audio_file": "test_600s.wav",
+      "duration": 600,
+      "processing_time": 43.89289514144388,
+      "rtf": 0.0731548252357398,
+      "success": true
+    }
+  ]
+}

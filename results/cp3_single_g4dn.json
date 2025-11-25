@@ -1,0 +1,84 @@
+{
+  "summary": {
+    "instance": "g4dn.xlarge",
+    "gpu": "T4",
+    "workers": 1,
+    "total_audios": 10,
+    "successful": 10,
+    "total_audio_duration": 1995,
+    "total_processing_time": 310.04915274527184,
+    "avg_rtf": 0.15541310914549966
+  },
+  "details": [
+    {
+      "audio_file": "test_10s.wav",
+      "duration": 10,
+      "processing_time": 1.5653427227164032,
+      "rtf": 0.15653427227164032,
+      "success": true
+    },
+    {
+      "audio_file": "test_15s.wav",
+      "duration": 15,
+      "processing_time": 2.0962847522912607,
+      "rtf": 0.13975231681941738,
+      "success": true
+    },
+    {
+      "audio_file": "test_20s.wav",
+      "duration": 20,
+      "processing_time": 2.8591568519128523,
+      "rtf": 0.14295784259564262,
+      "success": true
+    },
+    {
+      "audio_file": "test_60s.wav",
+      "duration": 60,
+      "processing_time": 9.64554318243374,
+      "rtf": 0.16075905304056232,
+      "success": true
+    },
+    {
+      "audio_file": "test_90s.wav",
+      "duration": 90,
+      "processing_time": 14.676513404602495,
+      "rtf": 0.16307237116224996,
+      "success": true
+    },
+    {
+      "audio_file": "test_120s.wav",
+      "duration": 120,
+      "processing_time": 16.70057766735681,
+      "rtf": 0.13917148056130677,
+      "success": true
+    },
+    {
+      "audio_file": "test_300s.wav",
+      "duration": 300,
+      "processing_time": 45.67898596363649,
+      "rtf": 0.15226328654545498,
+      "success": true
+    },
+    {
+      "audio_file": "test_360s.wav",
+      "duration": 360,
+      "processing_time": 55.43398367413861,
+      "rtf": 0.15398328798371835,
+      "success": true
+    },
+    {
+      "audio_file": "test_420s.wav",
+      "duration": 420,
+      "processing_time": 63.51802469349341,
+      "rtf": 0.15123339212736525,
+      "success": true
+    },
+    {
+      "audio_file": "test_600s.wav",
+      "duration": 600,
+      "processing_time": 97.87473983268977,
+      "rtf": 0.16312456638781628,
+      "success": true
+    }
+  ]
+}

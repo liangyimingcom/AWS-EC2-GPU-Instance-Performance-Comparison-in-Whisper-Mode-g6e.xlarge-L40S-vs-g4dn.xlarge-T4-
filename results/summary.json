@@ -1,0 +1,28 @@
+{
+  "test_date": "2025-11-25",
+  "single_process": {
+    "g6e_avg_rtf": 0.07467907985545019,
+    "g4dn_avg_rtf": 0.15541310914549966,
+    "performance_ratio": 2.0810795934593638
+  },
+  "multi_process": {
+    "g6e_rps": 0.78,
+    "g4dn_rps": 0.11,
+    "g6e_p95": 36000.0,
+    "g4dn_p95": 270000.0,
+    "throughput_ratio": 7.090909090909091
+  },
+  "cost_efficiency": {
+    "g6e": {
+      "cost_per_hour": 1.21,
+      "rps": 0.78,
+      "requests_per_dollar": 2320.6611570247933
+    },
+    "g4dn": {
+      "cost_per_hour": 0.38,
+      "rps": 0.11,
+      "requests_per_dollar": 1042.1052631578948
+    },
+    "efficiency_ratio": 2.226897069872276
+  }
+}
